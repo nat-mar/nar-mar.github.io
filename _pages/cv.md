@@ -69,7 +69,6 @@ Awards
 Skills
 ======
 * **Languages:** Spanish (native), English (native), German (A2)
-* **Teaching technology:** Google Classroom, Pear Deck, EdPuzzle, Flippity, Mentimeter
 
 Professional Development
 ======
