@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* **Ph.D. in Curriculum and Instruction**, emphasis in Educational Technology, University of Florida, 2025–present
+* **Ph.D. in Educational Technology**, University of Florida, 2025–present
 * **M.A. in Romance Languages (Spanish)**, University of Missouri, 2024
   * GPA: 4.0
 * **B.A. in Education: English Language and Culture (Teaching Degree)**, Universidad Nacional de Cuyo, Argentina, 2020
