@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/2026-01-01-modeling-completion-time
 date: 2026-01-01
-venue: 'Springer Nature Switzerland'
+venue: 'Artificial Intelligence in Education'
 citation: 'Anthony F. Botelho, Zhongtian Huang, <b>Natalia S. Martín</b>, and Jinnie Shin. (2026). &quot;Modeling Completion Time in Mathematics Formative Assessments: Content-Based Prediction of Time Variation.&quot; <i>Springer Nature Switzerland</i>.'
 ---
 
