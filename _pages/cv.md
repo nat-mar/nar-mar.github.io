@@ -36,7 +36,7 @@ Publications
 Presentations & Posters
 ======
 * **Martín, N. S.**, Vest, N. A., Closser, A. H., & Botelho, A. F. (2026). *More than translation: The role of culture in online professional development courses* [Poster]. 8th International Workshop on Culturally-Aware Tutoring Systems (CATS 2026), co-located with the 27th International Conference on Artificial Intelligence in Education (AIED 2026).
-* Li, H., Lee, S., **Martín, N. S.**, Gao, X., Zhang, S., & Botelho, A. F. (2026, March). *CHECKPOINT: An AI-assisted platform for misconception-targeted K-12 assessment* [Presentation]. National AI Literacy Day @ UF: Forging the Future of Learning with AI, Institute for Advanced Learning Technologies & CS Everyone Center, University of Florida, Gainesville, FL. **Innovation in Design Award.**
+* Li, H., Lee, S., **Martín, N. S.**, Gao, X., Zhang, S., & Botelho, A. F. (2026, March). *CHECKPOINT: An AI-assisted platform for misconception-targeted K-12 assessment* [Roundtable]. National AI Literacy Day @ UF: Forging the Future of Learning with AI, Institute for Advanced Learning Technologies & CS Everyone Center, University of Florida, Gainesville, FL. **Innovation in Design Award.**
 
 Teaching Experience
 ======
