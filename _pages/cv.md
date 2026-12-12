@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* **Ph.D. in Educational Technology**, University of Florida, 2025–present
+* **Ph.D. in Curriculum and Instruction**, emphasis in Educational Technology, University of Florida, 2025–present
 * **M.A. in Romance Languages (Spanish)**, University of Missouri, 2024
 * **B.A. in Education: English Language and Culture (Teaching Degree)**, Universidad Nacional de Cuyo, Argentina, 2020
   * Magna Cum Laude
@@ -31,7 +31,7 @@ Research Experience
 Publications
 ======
 * **Martín, N. S.**, Vest, N. A., Closser, A. H., & Botelho, A. F. (2026). Not all who avoid help are lost: The relations between help avoidance and performance in a digital learning platform. *Contemporary Educational Psychology*, 102505. [https://doi.org/10.1016/j.cedpsych.2026.102505](https://doi.org/10.1016/j.cedpsych.2026.102505)
-* Botelho, A. F., Huang, Z., **Martín, N. S.**, & Shin, J. (2026). Modeling completion time in mathematics formative assessments: Content-based prediction of time variation. Springer Nature Switzerland.[https://link.springer.com/chapter/10.1007/978-3-032-29755-6_21](https://link.springer.com/chapter/10.1007/978-3-032-29755-6_21)
+* Botelho, A. F., Huang, Z., **Martín, N. S.**, & Shin, J. (2026). Modeling completion time in mathematics formative assessments: Content-based prediction of time variation. Springer Nature Switzerland.
 
 Presentations & Posters
 ======
@@ -46,6 +46,8 @@ Teaching Experience
 * **Spanish Instructor**, University of Missouri, August 2022–May 2024
   * Taught eight sections of Spanish 1200 and Spanish 2100 (80 undergraduate students in total).
   * Designed authentic materials and interactive visual aids, and organized monthly activities with the local Latino community.
+* **Guest Lecturer**, University of Missouri, Fall 2022
+  * Delivered guest lectures on Argentine culture in two sections of Spanish 1200.
 * **Spanish Instructor**, Webster University, Saint Louis, MO, August 2021–May 2022
   * Taught Spanish 1100 and Spanish 2090 to 30 undergraduate students, maintaining 90% target-language use in class.
   * Led biweekly Spanish language and culture tables and organized a multilingual fair.
@@ -59,15 +61,16 @@ Teaching Experience
 
 Awards
 ======
+* Travel Grant to attend AIED 2026 (Festival of Learning, Korea), Lastinger Center for Learning, University of Florida, 2026
 * Innovation in Design Award (team award, for CHECKPOINT), National AI Literacy Day @ UF, University of Florida, 2026
 * MU Excellence Award, University of Missouri, 2024
 * Exchange Program Scholarship (Webster University), Universidad Nacional de Cuyo, 2021–2022
 * Graduated with High Academic Honors, Universidad Nacional de Cuyo, 2020
 * Exchange Program Scholarship (Dickinson College), Universidad Nacional de Cuyo, 2019
 
-Skills
+Languages
 ======
-* **Languages:** Spanish (native), English (native), German (A2)
+* Spanish (native), English (native), German (A2)
 
 Professional Development
 ======
@@ -75,6 +78,12 @@ Professional Development
 * Innovations in Language Pedagogy: AI and technology in the language classroom, University of Missouri, 2023
 * Game-Based Learning Community of Practice, University of Missouri, 2022
 * Google Workspace for Educators, Mendoza, Argentina, 2021
+
+Peer Review
+======
+* International Conference on Artificial Intelligence in Education (AIED), 2026
+* AI Literacy For All: 2nd International Workshop on AI Literacy Education For All, Festival of Learning, 2026
+* *Journal of Numerical Cognition*, 2026
 
 Service & Activities
 ======
