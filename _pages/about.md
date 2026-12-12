@@ -20,9 +20,12 @@ I have previously conducted research with the Lastinger Center for Learning and 
 * **Instructional Design & Assessment**: Designing formative assessments and analyzing problem-level dynamics in mathematics education.
 
 ### Publications
-* **Modeling Completion Time in Mathematics Formative Assessments: Content-Based Prediction of Time Variation**  
+* **[Not All Who Avoid Help Are Lost: The Relationship Between Help Avoidance and Performance in a Digital Learning Platform](https://www.sciencedirect.com/science/article/abs/pii/S0361476X26000639)**   
+  **Natalia S. Martín**, N. A. Vest, A. H. Closser, Anthony F. Botelho  
+  *Contemporary Educational Psychology*, 2026.
+* **[Modeling Completion Time in Mathematics Formative Assessments: Content-Based Prediction of Time Variation](https://link.springer.com/chapter/10.1007/978-3-032-29755-6_21)**  
   Anthony F. Botelho, Zhongtian Huang, **Natalia S. Martín**, Jinnie Shin  
-  *Springer Nature Switzerland*, 2026.
+  *Artificial Intelligence in Education*, 2026.
 
 ### Presentations & Posters
 * **More than Translation: The Role of Culture in Online Professional Development Courses** `[Poster]`  
