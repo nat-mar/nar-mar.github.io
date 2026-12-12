@@ -23,7 +23,7 @@ Research Experience
 * **Graduate Research Assistant**, [Data Science Methods for Digital Learning Platforms](https://learninganalytics.upenn.edu/IES/digital_training.html), University of Florida & University of Pennsylvania, 2026–present
   * Certificate program funded by the Institute of Education Sciences (Award #R305B230007), training researchers to apply data science methods to data from digital learning platforms.
   * Support the delivery of the program's training modules.
-* **Graduate Research Assistant**, Lastinger Center for Learning, University of Florida, August 2025–May 2026
+* **Graduate Research Assistant**, [Lastinger Center for Learning](https://lastinger.ufl.edu), University of Florida, August 2025–May 2026
   * Supervisor: Dr. Anthony F. Botelho
   * Cleaned, managed, and analyzed student interaction data to support educational research studies.
   * Collaborated with faculty on the design and implementation of studies and on interpreting findings.
