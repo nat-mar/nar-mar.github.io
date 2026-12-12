@@ -79,6 +79,7 @@ Professional Development
 
 Service & Activities
 ======
+* Organizer, Spanish Club, University of Missouri, 2022–2024
 * Organizer, Dancing around Latin America, University of Missouri, 2024
 * Social Media Chair, Published with Intent book club, University of Missouri, 2022–2023
 * Junior Assistant, Association of Latin American Students at Mizzou, 2023
