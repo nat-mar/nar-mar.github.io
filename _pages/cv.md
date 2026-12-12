@@ -30,7 +30,7 @@ Research Experience
 Publications
 ======
 * **Martín, N. S.**, Vest, N. A., Closser, A. H., & Botelho, A. F. (2026). Not all who avoid help are lost: The relations between help avoidance and performance in a digital learning platform. *Contemporary Educational Psychology*, 102505. [https://doi.org/10.1016/j.cedpsych.2026.102505](https://doi.org/10.1016/j.cedpsych.2026.102505)
-* Botelho, A. F., Huang, Z., **Martín, N. S.**, & Shin, J. (2026). Modeling completion time in mathematics formative assessments: Content-based prediction of time variation. Springer Nature Switzerland.
+* Botelho, A. F., Huang, Z., **Martín, N. S.**, & Shin, J. (2026). Modeling completion time in mathematics formative assessments: Content-based prediction of time variation. Artificial Intelligence in Education.
 
 Presentations & Posters
 ======
